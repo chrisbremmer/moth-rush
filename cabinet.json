@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "jam-moth-rush-ec6abae9",
+  "title": "Moth Rush",
+  "platform": "gbc",
+  "status": "development",
+  "supportedHardware": [
+    "Game Boy Color",
+    "ModRetro Chromatic"
+  ],
+  "changelog": "CHANGELOG.md",
+  "documents": [
+    "README.md",
+    "TESTING.md",
+    "STATUS.md"
+  ],
+  "builds": [
+    {
+      "rom": "dist/development/jam-moth-rush-ec6abae9-a.gbc",
+      "sha256": "ec6abae950f2bc097f3e5d21bbaa929a7e2ee0c3dcff1c4694f6ad0e41681851",
+      "version": "0.1.0",
+      "channel": "development",
+      "tests": "Verified matching GBDK builds and controller replays in PyBoy and the Cabinet core."
+    }
+  ],
+  "genre": [
+    "Arcade survival"
+  ],
+  "description": "Bait a pursuit into your route, then dash straight through it. Will your wings recharge in time for the next crossing?",
+  "controls": [
+    "D-pad to fly in eight directions",
+    "Tap A to dash and stun red bugs until they flash",
+    "Start to play or retry"
+  ],
+  "instructions": "Collect all 24 flowers across three groves without getting caught.",
+  "version": "0.1.0",
+  "screenshots": [
+    "cabinet/screenshots/01.png",
+    "cabinet/screenshots/02.png",
+    "cabinet/screenshots/03.png",
+    "cabinet/screenshots/04.png",
+    "cabinet/screenshots/05.png"
+  ],
+  "repository": "https://github.com/chrisbremmer/moth-rush",
+  "tags": [
+    "Game jam"
+  ]
+}
